@@ -1,0 +1,129 @@
+.footer-section {
+  background: linear-gradient(
+    90deg,
+    rgba(10, 10, 42, 1) 0%,
+    rgba(58, 12, 163, 1) 50%,
+    rgba(36, 36, 62, 1) 100%
+  );
+  color: #fff;
+  padding: 60px 20px 40px 20px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+/* Logo & Brand */
+.footer-logo-brand {
+  flex: 1 1 300px;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo img {
+  width: 160px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 15px #b026ff);
+}
+
+.footer-logo-brand p {
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+/* Columns: Mysteries, Nav, Legal, Social */
+.footer-mysteries, .footer-nav, .footer-legal, .footer-social {
+  flex: 1 1 180px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-mysteries h3, .footer-nav h3, .footer-legal h3, .footer-social h3 {
+  font-size: 1.5rem;
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+  margin-bottom: 15px;
+}
+
+.footer-mysteries a, .footer-nav a, .footer-legal a {
+  display: block;
+  color: #fff;
+  margin-bottom: 10px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-mysteries a:hover, .footer-nav a:hover, .footer-legal a:hover {
+  color: #b026ff;
+  text-shadow: 0 0 10px #b026ff, 0 0 20px #00ffcc;
+}
+
+/* Social Icons */
+.footer-social {
+  align-items: flex-start;
+}
+
+.footer-social .social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-social .social-icons a {
+  color: #fff;
+  font-size: 1.6rem;
+  transition: all 0.3s ease;
+}
+
+.footer-social .social-icons a:hover {
+  color: #00ffcc;
+  transform: scale(1.3);
+  filter: drop-shadow(0 0 15px #00ffcc);
+}
+
+/* Bottom copyright */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  color: #ccc;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer-container {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer-logo-brand {
+    align-items: center;
+    max-width: 100%;
+  }
+
+  .footer-mysteries, .footer-nav, .footer-legal, .footer-social {
+    flex: 1 1 100%;
+    margin-top: 25px;
+    align-items: center;
+  }
+
+  .footer-social .social-icons {
+    justify-content: center;
+  }
+
+  .footer-logo img {
+    width: 140px;
+  }
+}

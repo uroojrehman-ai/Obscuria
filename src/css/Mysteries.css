@@ -1,0 +1,121 @@
+.hero-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 1s ease-in-out;
+    display: flex;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+}
+
+.hero-indicators {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 2;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.indicator.active {
+    opacity: 1;
+}
+
+
+
+/* mysteries */
+.mystery-section {
+    padding: 70px 20px;
+    background: linear-gradient(90deg, #0a0a2a, #3a0ca3, #24243e);
+    color: white;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.3rem;
+    margin-bottom: 40px;
+    text-shadow: 0 0 12px #ff00ff;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.mystery-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 12px rgba(255, 0, 255, 0.3);
+}
+
+.mystery-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 25px rgba(255, 0, 255, 0.8);
+}
+
+.mystery-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.mystery-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.mystery-card p {
+    font-size: 0.95rem;
+    color: #ddd;
+    margin-bottom: 12px;
+}
+
+.read-more {
+    padding: 10px 20px;
+    background: #ff00ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.read-more:hover {
+    background: #ff33cc;
+}
+

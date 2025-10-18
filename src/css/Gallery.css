@@ -1,0 +1,373 @@
+/* Full Page Dark Theme */
+body, .gallery-hero, .top10-section {
+  background: linear-gradient(135deg, #050011, #12002b, #0a1f33);
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Hero Section */
+.gallery-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: url("/hole.webp") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  padding-left: 10%;
+  overflow: hidden;
+}
+
+.hero-title {
+  font-family: "Creepster", cursive;
+  font-size: 3.5rem;
+  color: #00ffcc;
+  text-shadow: 0 0 15px #00ffcc, 0 0 30px #b026ff;
+  margin-bottom: 20px !important;
+}
+
+.hero-subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-bottom: 30px !important;
+  line-height: 1.5;
+}
+
+.hero-btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: 2px solid #00ffcc;
+  background: transparent;
+  color: #00ffcc;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #00ffcc;
+  color: #0a0a2a;
+  box-shadow: 0 0 20px #00ffcc, 0 0 40px #b026ff;
+}
+
+/* Top 10 Mysteries Section */
+.top10-section {
+  width: 90%;
+  margin: 80px auto;
+}
+
+.top10-section h2 {
+  font-family: "Creepster", cursive;
+  font-size: 2.8rem;
+  color: #00ffcc;
+  text-shadow: 0 0 15px #00ffcc, 0 0 30px #b026ff;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.top10-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.top10-card {
+  background: rgba(20, 20, 40, 0.8);
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.top10-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px #00ffcc, 0 0 50px #b026ff;
+}
+
+/* Image */
+.mystery-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.top10-card:hover .mystery-img {
+  transform: scale(1.05);
+}
+
+/* Card Content */
+.card-content {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-content h3 {
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.wishlist-icon {
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.wishlist-icon.active {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #b026ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content {
+    max-width: 90%;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .gallery-hero {
+    justify-content: center;
+  }
+}
+
+
+/* Unsolved Mysteries Section */
+.unsolved-section h2 {
+  font-family: "Creepster", cursive;
+  color: #ff0066;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* Flex container */
+.unsolved-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Panel base */
+.unsolved-panel {
+  height: 60vh;
+  width: 200px;
+  border-radius: 30px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin: 10px;
+  transition: all 1s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.unsolved-panel h5 {
+  opacity: 0;
+  color: white;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
+
+/* Hover effect */
+.unsolved-panel:hover {
+  width: 30%;
+}
+
+.unsolved-panel:hover h5 {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .unsolved-panel {
+    width: 90%;
+    height: 40vh;
+  }
+
+  .unsolved-panel:hover {
+    width: 90%;
+  }
+}
+
+
+.controversial-section {
+  padding: 40px 10%;
+  background: linear-gradient(135deg, #050011, #12002b, #0a1f33);
+}
+
+.section-title {
+  font-family: "Creepster", cursive;
+  color: #b026ff;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 35px;
+  text-shadow: 0 0 15px #b026ff, 0 0 30px #00ffcc;
+}
+
+.controversial-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.controversial-card {
+  display: flex;
+  align-items: center;
+  background: rgba(20,20,40,0.85);
+  border-radius: 20px;
+  padding: 15px;
+  transition: all 0.3s ease;
+  gap: 20px;
+}
+
+.card-img {
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 15px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.controversial-card:hover .card-img {
+  transform: scale(1.05);
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-family: "Creepster", cursive;
+  color: #00ffcc;
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.wishlist-icon {
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  margin-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+.wishlist-icon.active {
+  color: #ff0066;
+  text-shadow: 0 0 8px #ff0066, 0 0 15px #b026ff;
+}
+
+.card-desc {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.95rem;
+  color: #d0f0ff;
+  margin-bottom: 8px;
+}
+
+.card-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: #b026ff;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  box-shadow: 0 0 8px #b026ff;
+}
+
+.controversial-card:hover {
+  box-shadow: 0 0 25px #00ffcc, 0 0 35px #b026ff;
+}
+
+
+.others-section {
+  padding: 50px 10%;
+  background: #050011;
+  color: #fff;
+  text-align: center;
+}
+
+.others-section h2 {
+  font-family: "Creepster", cursive;
+  font-size: 3rem;
+  color: #00ffcc;
+  text-shadow: 0 0 15px #00ffcc, 0 0 30px #b026ff;
+  margin-bottom: 40px;
+}
+
+.others-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.other-card {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.other-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s ease;
+}
+
+.other-title {
+  opacity: 0;
+  color: #ff00ff;
+  font-family: "Creepster", cursive;
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff, 0 0 30px #ff00ff;
+  transition: all 0.5s ease;
+}
+
+.other-card:hover .other-overlay {
+  background: rgba(0,0,0,0.7);
+}
+
+.other-card:hover .other-title {
+  opacity: 1;
+}

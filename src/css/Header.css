@@ -1,0 +1,69 @@
+/* Sticky navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 10, 42, 1) 0%,
+    rgba(58, 12, 163, 1) 50%,
+    rgba(36, 36, 62, 1) 100%
+  );
+  border-radius: 0 0 25px 25px; /* bottom corners rounded */
+  padding: 10px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Navbar links spacing */
+.navbar-nav .nav-item {
+  margin: 0 12px; /* gap between links (increase this if you want more space) */
+}
+
+/* Navbar links animation */
+.navbar .nav-link {
+  position: relative;
+  color: #ffffff !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link::before,
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 0%;
+  background: #00ffcc;
+  bottom: -5px;
+  transition: all 0.4s ease;
+}
+
+.navbar .nav-link::before {
+  left: 0;
+}
+.navbar .nav-link::after {
+  right: 0;
+}
+
+/* Hover effect like logo animation */
+.navbar .nav-link:hover::before,
+.navbar .nav-link:hover::after {
+  width: 50%;
+}
+
+.navbar .nav-link:hover {
+  color: #00ffcc !important;
+}
+/* Exploring button custom color */
+.navbar .btn {
+  border: 2px solid #00ffcc;
+  color: #00ffcc !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn:hover {
+  background-color: #00ffcc;
+  color: #0a0a2a !important; /* dark background pe readable rahe */
+  box-shadow: 0 0 10px #00ffcc;
+}
